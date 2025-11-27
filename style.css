@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    height: 40px;
+    /* width: 100vw; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #292828;
+    color: #b3afaf;
+    position: sticky;
+    top: 0;
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    margin: 0px 15px;
+    font-size: small;
+}
+section{
+    display: flex;
+    flex-direction: column;
+}
+section div{
+    
+    height: 82vh;
+    /* width: 100vw; */
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btn{
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+}
+section .first{
+    color: white;
+    background-image: url(assets/hero_iphone_17_pro__bknyzxfk2agi_medium_2x.jpg);
+    background-position: center;
+    background-size: contain;
+}
+.first h1{
+    margin-top: 40px;
+    color:#f5f5f7;
+    font-size: 3em;
+    font-weight: 900;
+    letter-spacing: -0.002em;
+    font-family: "apple", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.first p{
+    color: #f5f5f7;
+    font-size: 1.8em;
+    font-weight: 500;
+    letter-spacing: -0.009em;
+    font-family: "apple", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.bluebtn{
+    color: white;
+    background-color:#0071e3;
+    margin-top: 20px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 10px;
+}
+.nrmlbtn{
+    color:blue;
+    background-color:transparent;
+    margin-top: 20px;
+    font-size: 1em;
+    /* font-weight: bold; */
+    border-radius: 20px;
+    border: 1px solid blue;
+    padding: 10px;
+}
+.nrmlbtn:hover{
+    color: white;
+    background-color:#0071e3;
+}
+section .second{
+    background-image: url(assets/hero_iphone_air__0gxyavihpiqu_large.jpg);
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.second h1{
+    margin-top: 40px;
+    color: #292828;
+    font-size: 3em;
+    font-weight: 900;
+    letter-spacing: -0.002em;
+    font-family: "apple", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.second p{
+    color: #292828;
+    font-size: 1.8em;
+    font-weight: 500;
+    letter-spacing: -0.009em;
+    font-family: "apple", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+section .third{
+    background-image: url(assets/promo_iphone_17__bhofuohbsu3m_large.jpg);
+    background-position: center 5px ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.third h1{
+    margin-top: 40px;
+    color: #292828;
+    font-size: 3em;
+    font-weight: 900;
+    letter-spacing: -0.002em;
+    font-family: "apple", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.third p{
+    color: #292828;
+    font-size: 1.8em;
+    font-weight: 500;
+    letter-spacing: -0.009em;
+    font-family: "apple", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 20px;
+}
+.topleft{
+    background-image: url(assets/promo_apple_watch_ultra3__bwvslhbxx99e_large\ \(1\).jpg);
+    background-position: center;
+    color: white;
+    
+}
+.griditem{
+    height: 500px;
+     display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+}
+.topright{
+    background-image: url(assets/promo_apple_watch_series_11__b63hxviqvonm_large.jpg);
+    background-position: center;
+    color:black;
+}
+.midleft{
+    background-image: url(assets/promo_airpodspro_3__f6xmza7bglei_large.jpg);
+    background-position: center;
+}
+.midright{
+    background-image: url(assets/hero_iphone_air__0gxyavihpiqu_large.jpg);
+    background-position: center center ;
+}
+.bottomleft{
+    background-image: url(assets/promo_iphone_tradein__bugw15ka691e_large.jpg);
+    background-position: center center;
+}
+.bottomright{
+    background-image: url(assets/promo_apple_watch_se_3__fz5y29qx5mmy_large.jpg);
+    background-position: center 80px;
+}
